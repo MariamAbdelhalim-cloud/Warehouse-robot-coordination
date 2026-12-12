@@ -1,0 +1,18 @@
+Task 3 – Independent A* Search
+
+Objective
+
+Implement an independent A* pathfinding algorithm to serve as a baseline for comparing its performance with Multi-Agent Pathfinding (MAPF).
+
+Responsibilities
+
+* Implement the A* search algorithm for individual robots.
+* Calculate the shortest path between a robot’s starting position and its destination.
+* Use the warehouse grid and obstacles provided by Task 1.
+* Allow multiple robots to plan their paths independently.
+* Record execution time and path length.
+* Track collisions that may occur when robots follow independently generated paths.
+
+Expected Output
+
+A functional independent A* module that generates robot paths and provides performance metrics for comparison with MAPF.
