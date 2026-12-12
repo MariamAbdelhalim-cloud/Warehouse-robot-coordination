@@ -1,0 +1,18 @@
+Task 2 – Multi-Agent Pathfinding (MAPF)
+
+Objective
+
+Implement a Multi-Agent Pathfinding algorithm that allows multiple warehouse robots to navigate through the warehouse while avoiding collisions.
+
+Responsibilities
+
+* Implement MAPF for 3–5 warehouse robots.
+* Generate collision-free paths for all robots.
+* Prevent vertex conflicts (two robots occupying the same cell at the same time).
+* Prevent edge conflicts (two robots swapping positions simultaneously).
+* Handle path conflicts between multiple robots.
+* Use the warehouse grid provided by Task 1.
+
+Expected Output
+
+A functional MAPF module that generates collision-free paths for multiple robots and provides movement plans for the simulation.
