@@ -1,0 +1,18 @@
+Task 4 – Package Arrival Forecasting
+
+Objective
+
+Develop a Neural Network model that predicts warehouse package arrival patterns and estimates delivery duration and congestion levels.
+
+Responsibilities
+
+* Prepare and preprocess package arrival data.
+* Build and train a Neural Network model.
+* Predict future package arrival patterns.
+* Estimate delivery duration.
+* Forecast congestion levels in warehouse aisles.
+* Provide prediction results to Task 5 for task allocation and route optimization.
+
+Expected Output
+
+A trained Neural Network model that generates package arrival, duration, and congestion predictions to support warehouse robot coordination.
