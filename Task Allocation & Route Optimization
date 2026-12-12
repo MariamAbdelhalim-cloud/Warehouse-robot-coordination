@@ -1,0 +1,24 @@
+Task 5 – Task Allocation & Route Optimization
+
+Objective
+
+Build an optimization module that decides which robot should handle each package and in what order to complete deliveries as efficiently as possible.
+
+Responsibilities
+
+* Implement Ant Colony Optimization (ACO) to assign unassigned packages to available robots.
+* Determine the optimal sequence of package pickup and drop-off locations.
+* Connect the fitness function to Task 4’s duration and congestion predictions.
+* Give higher urgency to packages with priority == 2.
+* Optimize total delivery time and energy consumption.
+* Coordinate package assignments based on robot availability and capacity.
+
+Bonus Features
+
+* Support multi-package batching for robots with capacity greater than 1.
+* Implement a multi-objective fitness function balancing delivery time (70%) and energy consumption (30%).
+* Automatically redirect robots with battery levels below 25% to the nearest charging dock.
+
+Expected Output
+
+An optimization module that generates efficient robot-to-package assignments, optimized pickup and drop-off sequences, and reports showing delivery time and energy savings.
