@@ -10,7 +10,7 @@ except ImportError:
     pygame = None
     HAS_PYGAME = False
 
-from robot_coordination_energy import WarehouseSimulation
+from RobotCoordinationExecution import WarehouseSimulation
 from task1_environment import (
     CELL_CHARGER,
     CELL_FREE,
