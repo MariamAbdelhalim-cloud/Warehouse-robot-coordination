@@ -2,8 +2,8 @@ import random
 from collections import deque
 from typing import Dict, Optional, Tuple
 
-from multi_agent_pathfinding import MAPFCoordinator, SpaceTimePathfinder
-from package_arrival_forecasting import DemandForecasterNN
+from MultiAgentPathfindingMAPF import MAPFCoordinator, SpaceTimePathfinder
+from PackageArrivalForecasting import DemandForecasterNN
 from task1_environment import CELL_SLOW, Package, Robot, WarehouseEnv
 from TaskAllocationRouteOptimization import ACOTaskAllocator, AssignmentReport
 
