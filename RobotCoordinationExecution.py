@@ -197,6 +197,8 @@ class WarehouseSimulation:
                 self.last_aco_report = report
 
         self._update_robot_missions()
+        if self.use_mapf:
+            self.coordinator.replan_all_active(force_all=True)
         self._execute_movements()
 
         total_energy = sum(r.total_energy_used for r in self.env.robots)

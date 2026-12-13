@@ -179,8 +179,25 @@ class MAPFCoordinator:
             self.vertex_table.clear()
             self.edge_table.clear()
 
+            static_robots = [
+                rob
+                for rob in ordered_robots
+                if rob.state in ("charging", "idle") or rob.target_pos is None
+            ]
+            active_robots = [
+                rob
+                for rob in ordered_robots
+                if rob.state not in ("charging", "idle") and rob.target_pos is not None
+            ]
+            for rob in static_robots:
+                self._reserve_path(rob.robot_id, [rob.pos], self.env.tick)
+            for rob in active_robots:
+                self.plan_for_robot(rob, rob.target_pos)
+                replanned += 1
+            return replanned
+
         for rob in ordered_robots:
-            if rob.state == "charging" or rob.target_pos is None:
+            if rob.state in ("charging", "idle") or rob.target_pos is None:
                 self._reserve_path(rob.robot_id, [rob.pos], self.env.tick)
                 continue
 
