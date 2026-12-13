@@ -1,3 +1,4 @@
+import pygame
 from PerformanceEvaluationGUI import WarehouseGUI, run_mapf_vs_astar_benchmark
 from RobotCoordinationExecution import WarehouseSimulation
 from task1_environment import WarehouseEnv
